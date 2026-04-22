@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>Heart Attack Risk Predictor</title>
+
+<link rel="stylesheet" href="/static/style.css">
+
+</head>
+
+<body>
+
+<div class="main-container">
+
+<h1>🫀 COVID Vaccinated Heart Attack Risk Predictor</h1>
+
+<p class="subtitle">
+AI system to assess cardiovascular risk after vaccination
+</p>
+
+<div class="card">
+
+<h2>Patient Details</h2>
+
+<div class="form-grid">
+
+<input id="age" placeholder="Age">
+
+<select id="sex">
+<option value="">Gender</option>
+<option value="0">Female</option>
+<option value="1">Male</option>
+</select>
+
+<select id="vaccine_type">
+<option value="">Vaccine Type</option>
+<option value="0">Pfizer</option>
+<option value="1">Moderna</option>
+<option value="2">AstraZeneca</option>
+</select>
+
+<select id="doses">
+<option value="">Vaccination Status</option>
+<option value="0">Not Vaccinated</option>
+<option value="1">First Dose</option>
+<option value="2">Second Dose</option>
+<option value="3">Booster</option>
+</select>
+
+<input id="days_since_last_dose" placeholder="Days Since Last Dose">
+
+<input id="bmi" placeholder="BMI">
+
+<select id="smoking">
+<option value="">Smoking</option>
+<option value="0">No</option>
+<option value="1">Yes</option>
+</select>
+
+<select id="diabetes">
+<option value="">Diabetes</option>
+<option value="0">No</option>
+<option value="1">Yes</option>
+</select>
+
+<select id="hypertension">
+<option value="">Hypertension</option>
+<option value="0">No</option>
+<option value="1">Yes</option>
+</select>
+
+<input id="cholesterol" placeholder="Cholesterol Level">
+
+<input id="heart_rate" placeholder="Heart Rate">
+
+<input id="systolic_bp" placeholder="Systolic Blood Pressure">
+
+<select id="prior_covid_infection">
+<option value="">Prior Covid Infection</option>
+<option value="0">No</option>
+<option value="1">Yes</option>
+</select>
+
+<select id="myocarditis_history">
+<option value="">Myocarditis History</option>
+<option value="0">No</option>
+<option value="1">Yes</option>
+</select>
+
+<input id="troponin" placeholder="Troponin Level">
+
+</div>
+
+<button onclick="predict()">Predict Risk</button>
+
+<div id="result-box">
+<h2 id="result"></h2>
+</div>
+
+</div>
+
+</div>
+
+<script src="/static/script.js"></script>
+
+</body>
+</html>
